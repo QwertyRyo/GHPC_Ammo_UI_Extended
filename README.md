@@ -27,3 +27,5 @@ Programming: Qwertyryo
 1.2.1 - Fixed bug where the shells UI would show up in AAR
 
 1.2.2 - Formatting fix, fixed "No ammunition" message not showing up.
+
+1.3 - Added Reload Times
