@@ -119,7 +119,6 @@ namespace AmmoDisplayMod
                 if (queuedClipType != null && !queuedClipType.Equals(feed.LoadedClipType))
                 {
                     FieldInfo loadoutManagerField = typeof(AmmoFeed).GetField("_loadoutManager", BindingFlags.NonPublic | BindingFlags.Instance);
-                    //For some reason, C# doesn't like me pre-defining this instance in its own if(flag2) earlier.
                     LoadoutManager loadoutManager = loadoutManagerField?.GetValue(feed) as LoadoutManager;
                     int totalAmmoOfQueuedType = loadoutManager.GetCurrentAmmoCount(queuedClipType);
                     int queuedReadyRack = 0;
@@ -133,7 +132,8 @@ namespace AmmoDisplayMod
                 }
                 if (feed.Reloading)
                 {
-                    __instance._sb.Append(feed.WaitingOnRestock ? "\nRESTOCKING..." : "\nRELOADING...");
+                    float reloadTimeRemaining = feed._totalReloadTime - feed._clipFeedTime;
+                    __instance._sb.Append(feed.WaitingOnRestock ? "\nRESTOCKING..." : "\nRELOADING " + reloadTimeRemaining.ToString("0.0") + "s" );
                 }
                 else if (weapon.CurrentClipRemainingCount == 0)
                 {
