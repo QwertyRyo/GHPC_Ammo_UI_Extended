@@ -1,12 +1,14 @@
 # Ammo_UI_Extended for Gunner HEAT PC!
 
-Version 1.2.1 of Ammo_UI_Extended in Gunner HEAT PC. 
+Version 1.3 of Ammo_UI_Extended in Gunner HEAT PC. 
 
 Your ammo UI will now show (X+Y+Z), where X is the amount of rounds in your current clip/breech, Y is the amount of rounds in your ready rack, and Z is the amount of rounds you have in storage. This can be useful in determining how much ammo you have in total to work with. 
 
 If you queue a new ammo type, it will now display (X+Y), where X is the amount of rounds in the ready rack, and Y is the amount of rounds in reserve.
 
 If you run out of one type of ammunition or have manual reloads enabled, you will be able to see all available ammo ready racks / reserves.
+
+You can also view the reload time of your ammunition
 
 ***Installation***  
 This mod requires MelonLoader Version 0.6.1.
